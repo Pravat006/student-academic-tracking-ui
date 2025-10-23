@@ -61,14 +61,12 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
     try {
       console.log("Auth context login called with:", { registrationNumber, password })
 
-      // Simulate API call
       await new Promise((resolve) => setTimeout(resolve, 1000))
 
-      // Mock authentication - in real app, this would be an API call
       if (registrationNumber === "CS2021001" && password === "password123") {
         const userData: User = {
           registrationNumber: "CS2021001",
-          name: "John Doe",
+          name: "John ",
           email: "john.doe@university.edu",
           branch: "Computer Science",
         }
@@ -98,11 +96,9 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
     password: string
   }): Promise<boolean> => {
     try {
-      // Simulate API call
+
       await new Promise((resolve) => setTimeout(resolve, 1500))
 
-      // Mock registration success - in real app, this would be an API call
-      // For demo purposes, we'll just return true
       return true
     } catch (error) {
       console.error("Registration error:", error)
